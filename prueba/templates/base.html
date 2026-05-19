@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}App PAEC {% endblock %}</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <style>
+        .bg-green-100 { background-color: #e8f5e9; } 
+        .bg-green-200 { background-color: #83b385; } 
+        .bg-green-300 { background-color: #a5d6a7; } 
+        .text-green-100 { color: #e8f5e9; }
+        .text-green-200 { color: #83b385; }
+        .text-green-300 { color: #a5d6a7; }
+        .border-green-300 { border-color: #a5d6a7 !important; }
+
+        .bg-teal-100 { background-color: #e0f2f1; } 
+        .bg-teal-200 { background-color: #b2dfdb; }
+        .text-teal-100 { color: #e0f2f1; }
+        .text-teal-200 { color: #b2dfdb; }
+        .border-teal-200 { border-color: #b2dfdb !important; }
+
+        .bg-pink-100 { background-color: #fce4ec; } 
+        .bg-pink-200 { background-color: #f8bbd0; }  
+        .bg-pink-900 { background-color: #880e4f; }  
+        .text-pink-100 { color: #fce4ec; }
+        .text-pink-200 { color: #f8bbd0; }
+        .text-pink-900 { color: #880e4f; }
+    </style>
+</head>
+<body class="bg-green-100">
+     
+    {% block contenido %}
+    {% endblock %}
+
+    <footer class="bg-pink-900 text-white text-center py-3 mt-auto">
+        <small>Proyecto PAEC 2026.</small>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
